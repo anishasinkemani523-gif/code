@@ -1,0 +1,23 @@
+<!-- wap to increase count on button click and count color must be blue for odd numbers and pink for even-->
+
+<html>
+    <head>
+        <title>Document</title>
+       </head>
+       <body>
+        <button id="btn"> + </button>
+        <p id="count"> 0 </p>
+        <script>
+            const btn=document.getElementById("btn")
+            let c = 0;
+            btn.addEventListener("click", onClick); 
+            function onClick(){
+            const countEle = document.getElementById("count");
+            c = c + 1;
+            countEle.innerHTML = c
+            c%2==0? countEle.style.color="pink":
+            countELe.style.color="blue"
+            }
+        </script>
+       </body>
+</html>
